@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+    <h1>HAII PERKENALKAN NAMA KU INTANN :)</h1>
+    <p>Scroll ke bawah lebih dari 500px untuk melihat tombol muncul di kanan bawah.</p>
+  </header>
+
+  <main>
+    <!-- Konten bebas: memastikan panjang halaman > 2000px -->
+    <section class="content">
+      <h2>Latihan</h2>
+      <p> Buatlah sebuah halaman dan buatlah sebuah tombol yang menunjukan arah ke atas dengan posisi berada di kanan bawah, tombol bersifat hidden dan akan muncul jika telah melakukan scroll down > 500px. Jika tombol di klik, halaman akan langsung kembali ke posisi atas (top page header).</p>
+        <h4>Ketentuan:</h4>
+        <p>1. Konten halaman bebas, kedalaman scroll > 2000px. Dalam artian, halaman dapat di scroll down beberapa kali.</p>
+        <p>2. Design tombol bebas, silahkan berkreasi. Dengan arti bahwa tombol menunjukan arah ke atas untuk kembali k top page header.</p>
+        <p>3. Agar tidak mengganggu konten halaman, berikan nilai opacity terhadap tombol tersebut. Dan ketika hover, opacity menjadi 100%.</p>
+
+      <!-- Spacer yang membuat halaman panjang -->
+      <div class="spacer" aria-hidden="true"></div>
+
+      <h2>TAHU KAH KAMU ???</h2>
+      <p>Halaman ini memiliki panjang (spacer 2600px) supaya kedalaman scroll > 2000px, tombol panah ada di kanan bawah seperti pada umumnya, tersembunyi sampai scroll > 500px, menggunakan opacity 72% secara default dan menjadi 100% saat hover/fokus, serta saat diklik melakukan smooth scroll kembali ke atas.</p>
+    </section>
+  </main>
+
+  <!-- Tombol kembali ke atas -->
+  <button id="backToTop" class="back-to-top" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <!-- Simple SVG panah ke atas -->
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M12 4l-8 8h5v8h6v-8h5z"></path>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
